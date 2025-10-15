@@ -1,0 +1,11 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region NC_036472.1 1 1081
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1157337
+NC_036472.1	RefSeq	region	1	1081	.	+	.	ID=NC_036472.1:1..1081;Dbxref=taxon:1157337;Name=S1;collection-date=Nov-2011;country=Chile;gbkey=Src;genome=genomic;isolate=CGA280-05;mol_type=genomic RNA;nat-host=Atlantic salmon;segment=S1
+NC_036472.1	RefSeq	gene	29	1021	.	+	.	ID=gene-CYL32_sS1gp1;Dbxref=GeneID:35199808;Name=CYL32_sS1gp1;gbkey=Gene;gene_biotype=protein_coding;locus_tag=CYL32_sS1gp1
+NC_036472.1	RefSeq	CDS	29	1021	.	+	0	ID=cds-YP_009445957.1;Parent=gene-CYL32_sS1gp1;Dbxref=GenBank:YP_009445957.1,GeneID:35199808;Name=YP_009445957.1;Note=sigma3 protein;gbkey=CDS;locus_tag=CYL32_sS1gp1;product=outer clamp protein;protein_id=YP_009445957.1
+NC_036472.1	RefSeq	gene	108	482	.	+	.	ID=gene-CYL32_sS1gp2;Dbxref=GeneID:35199807;Name=CYL32_sS1gp2;gbkey=Gene;gene_biotype=protein_coding;locus_tag=CYL32_sS1gp2
+NC_036472.1	RefSeq	CDS	108	482	.	+	0	ID=cds-YP_009445958.1;Parent=gene-CYL32_sS1gp2;Dbxref=GenBank:YP_009445958.1,GeneID:35199807;Name=YP_009445958.1;Note=p13%2C non-structural protein;gbkey=CDS;locus_tag=CYL32_sS1gp2;product=non-structural protein;protein_id=YP_009445958.1
+
